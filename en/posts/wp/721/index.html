@@ -10,6 +10,12 @@
 	
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Reference https://www.topgate.co.jp/category/gcp Launching an instance ① Click “Compu… in the left menu">
+	<link rel="canonical" href="https://www.logical-dice.com/en/posts/wp/721/">
+	<link rel="alternate" hreflang="en" href="https://www.logical-dice.com/en/posts/wp/721/">
+	<link rel="alternate" hreflang="ja" href="https://www.logical-dice.com/posts/wp/721/">
+	<link rel="alternate" hreflang="x-default" href="https://www.logical-dice.com/posts/wp/721/">
+
 
 	<title>Creating an Instance on Google Cloud Platform|Logical Dice Techblog</title>
 
@@ -41,6 +47,8 @@
       <a href="/en/" class="nav-title">
         <img class="header-logo" src="/images/logo-banner.jpg" alt="Logical Dice Techblog" />
       </a>
+      <a href="/posts/wp/721/" class="lang-switch" lang="ja" hreflang="ja">日本語</a>
+
     </div>
   </nav>
 </header>
@@ -71,54 +79,54 @@
 <p>③ There&rsquo;s another short wait.<br>
 　When the instance creation screen appears, enter any name and select &ldquo;asia-northeast1-a&rdquo; as the zone. (Apparently the Tokyo region.)</p>
 <table>
-<thead>
-<tr>
-<th>Item</th>
-<th>Value</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Name</td>
-<td>Give it any name.</td>
-</tr>
-<tr>
-<td>Zone</td>
-<td>Select &ldquo;asia-northeast1-a&rdquo;. (Apparently the Tokyo region.)</td>
-</tr>
-<tr>
-<td>Machine type</td>
-<td>Choose according to the specs you need. micro if you want it cheap.</td>
-</tr>
-<tr>
-<td>Boot disk</td>
-<td>Choose the OS you want to install.</td>
-</tr>
-<tr>
-<td>Identity and API access</td>
-<td>Seems to be the permissions granted to this instance. Leave it at the default for now.</td>
-</tr>
-<tr>
-<td>Firewall</td>
-<td>Check these if you use HTTP or HTTPS</td>
-</tr>
-<tr>
-<td>Management</td>
-<td>Leave at default for now</td>
-</tr>
-<tr>
-<td>Disks</td>
-<td>Leave at default for now</td>
-</tr>
-<tr>
-<td>Networking</td>
-<td>Leave at default for now</td>
-</tr>
-<tr>
-<td>SSH keys</td>
-<td>Register the key from your local PC</td>
-</tr>
-</tbody>
+	<thead>
+			<tr>
+					<th>Item</th>
+					<th>Value</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>Name</td>
+					<td>Give it any name.</td>
+			</tr>
+			<tr>
+					<td>Zone</td>
+					<td>Select &ldquo;asia-northeast1-a&rdquo;. (Apparently the Tokyo region.)</td>
+			</tr>
+			<tr>
+					<td>Machine type</td>
+					<td>Choose according to the specs you need. micro if you want it cheap.</td>
+			</tr>
+			<tr>
+					<td>Boot disk</td>
+					<td>Choose the OS you want to install.</td>
+			</tr>
+			<tr>
+					<td>Identity and API access</td>
+					<td>Seems to be the permissions granted to this instance. Leave it at the default for now.</td>
+			</tr>
+			<tr>
+					<td>Firewall</td>
+					<td>Check these if you use HTTP or HTTPS</td>
+			</tr>
+			<tr>
+					<td>Management</td>
+					<td>Leave at default for now</td>
+			</tr>
+			<tr>
+					<td>Disks</td>
+					<td>Leave at default for now</td>
+			</tr>
+			<tr>
+					<td>Networking</td>
+					<td>Leave at default for now</td>
+			</tr>
+			<tr>
+					<td>SSH keys</td>
+					<td>Register the key from your local PC</td>
+			</tr>
+	</tbody>
 </table>
 <p>④ Once that&rsquo;s done, click the &ldquo;Create&rdquo; button at the bottom.<br>
 　There will be a wait while it processes; when it completes, the instance is created and assigned a global IP.<br>

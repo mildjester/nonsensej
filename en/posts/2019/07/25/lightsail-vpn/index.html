@@ -10,6 +10,12 @@
 	
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Steps for setting up an OpenVPN server on AWS Lightsail.">
+	<link rel="canonical" href="https://www.logical-dice.com/en/posts/2019/07/25/lightsail-vpn/">
+	<link rel="alternate" hreflang="en" href="https://www.logical-dice.com/en/posts/2019/07/25/lightsail-vpn/">
+	<link rel="alternate" hreflang="ja" href="https://www.logical-dice.com/posts/2019/07/25/lightsail-vpn/">
+	<link rel="alternate" hreflang="x-default" href="https://www.logical-dice.com/posts/2019/07/25/lightsail-vpn/">
+
 
 	<title>Setting Up an OpenVPN Server on Lightsail|Logical Dice Techblog</title>
 
@@ -41,6 +47,8 @@
       <a href="/en/" class="nav-title">
         <img class="header-logo" src="/images/logo-banner.jpg" alt="Logical Dice Techblog" />
       </a>
+      <a href="/posts/2019/07/25/lightsail-vpn/" class="lang-switch" lang="ja" hreflang="ja">日本語</a>
+
     </div>
   </nav>
 </header>
@@ -130,26 +138,26 @@ cd /usr/local/EasyRSA/
 ./easyrsa build-ca
 </code></pre><p>You&rsquo;ll be asked the following questions after running it; enter your answers.</p>
 <table>
-<thead>
-<tr>
-<th>Prompt</th>
-<th>Input</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Enter PEM pass phase:</td>
-<td>Any passphrase</td>
-</tr>
-<tr>
-<td>Verifying - Enter PEM pass phrase:</td>
-<td>Same as above</td>
-</tr>
-<tr>
-<td>Common Name (eg: your user, host, or server name) [Easy-RSA CA]:</td>
-<td>Any domain (e.g. xxxxx.com)</td>
-</tr>
-</tbody>
+	<thead>
+			<tr>
+					<th>Prompt</th>
+					<th>Input</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>Enter PEM pass phase:</td>
+					<td>Any passphrase</td>
+			</tr>
+			<tr>
+					<td>Verifying - Enter PEM pass phrase:</td>
+					<td>Same as above</td>
+			</tr>
+			<tr>
+					<td>Common Name (eg: your user, host, or server name) [Easy-RSA CA]:</td>
+					<td>Any domain (e.g. xxxxx.com)</td>
+			</tr>
+	</tbody>
 </table>
 <h3 id="generate-dh-parameters">Generate DH Parameters</h3>
 <pre tabindex="0"><code>./easyrsa gen-dh

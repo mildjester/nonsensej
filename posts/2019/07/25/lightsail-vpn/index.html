@@ -10,6 +10,12 @@
 	
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="AWSのLightsailにOpenVPNサーバーを立てる手順です。">
+	<link rel="canonical" href="https://www.logical-dice.com/posts/2019/07/25/lightsail-vpn/">
+	<link rel="alternate" hreflang="en" href="https://www.logical-dice.com/en/posts/2019/07/25/lightsail-vpn/">
+	<link rel="alternate" hreflang="ja" href="https://www.logical-dice.com/posts/2019/07/25/lightsail-vpn/">
+	<link rel="alternate" hreflang="x-default" href="https://www.logical-dice.com/posts/2019/07/25/lightsail-vpn/">
+
 
 	<title>LightsailにOpenVPNサーバーを立てる|Logical Dice 技術ブログ</title>
 
@@ -41,6 +47,8 @@
       <a href="/" class="nav-title">
         <img class="header-logo" src="/images/logo-banner.jpg" alt="Logical Dice 技術ブログ" />
       </a>
+      <a href="/en/posts/2019/07/25/lightsail-vpn/" class="lang-switch" lang="en" hreflang="en">English</a>
+
     </div>
   </nav>
 </header>
@@ -130,26 +138,26 @@ cd /usr/local/EasyRSA/
 ./easyrsa build-ca
 </code></pre><p>実行後に以下の質問をされるので入力してください。</p>
 <table>
-<thead>
-<tr>
-<th>入力項目</th>
-<th>入力内容</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Enter PEM pass phase:</td>
-<td>適当なパスフレーズ</td>
-</tr>
-<tr>
-<td>Verifying - Enter PEM pass phrase:</td>
-<td>上と同じもの</td>
-</tr>
-<tr>
-<td>Common Name (eg: your user, host, or server name) [Easy-RSA CA]:</td>
-<td>適当なドメイン(例：xxxxx.com)</td>
-</tr>
-</tbody>
+	<thead>
+			<tr>
+					<th>入力項目</th>
+					<th>入力内容</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>Enter PEM pass phase:</td>
+					<td>適当なパスフレーズ</td>
+			</tr>
+			<tr>
+					<td>Verifying - Enter PEM pass phrase:</td>
+					<td>上と同じもの</td>
+			</tr>
+			<tr>
+					<td>Common Name (eg: your user, host, or server name) [Easy-RSA CA]:</td>
+					<td>適当なドメイン(例：xxxxx.com)</td>
+			</tr>
+	</tbody>
 </table>
 <h3 id="dhパラメータを生成">DHパラメータを生成</h3>
 <pre tabindex="0"><code>./easyrsa gen-dh

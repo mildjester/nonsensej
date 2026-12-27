@@ -10,6 +10,12 @@
 	
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Notes on investigating the differences between debounce and throttle.">
+	<link rel="canonical" href="https://www.logical-dice.com/en/posts/2021/06/06/lodash-debounce-vs-throttle/">
+	<link rel="alternate" hreflang="en" href="https://www.logical-dice.com/en/posts/2021/06/06/lodash-debounce-vs-throttle/">
+	<link rel="alternate" hreflang="ja" href="https://www.logical-dice.com/posts/2021/06/06/lodash-debounce-vs-throttle/">
+	<link rel="alternate" hreflang="x-default" href="https://www.logical-dice.com/posts/2021/06/06/lodash-debounce-vs-throttle/">
+
 
 	<title>Differences Between lodash&#39;s debounce and throttle|Logical Dice Techblog</title>
 
@@ -41,6 +47,8 @@
       <a href="/en/" class="nav-title">
         <img class="header-logo" src="/images/logo-banner.jpg" alt="Logical Dice Techblog" />
       </a>
+      <a href="/posts/2021/06/06/lodash-debounce-vs-throttle/" class="lang-switch" lang="ja" hreflang="ja">日本語</a>
+
     </div>
   </nav>
 </header>
@@ -87,38 +95,38 @@ The first execution of the <code>throttle</code> method will wait for <code>awai
 <pre tabindex="0"><code>_.debounce(func, [wait=0], [options={}])
 </code></pre><p>The details of each item are as follows:</p>
 <table>
-<thead>
-<tr>
-<th>Item</th>
-<th>Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>func</td>
-<td>The function to be rate-limited.</td>
-</tr>
-<tr>
-<td>wait</td>
-<td>The number of milliseconds to delay invoking <code>func</code>. If <code>func</code> is invoked again during the delay, the timer is reset.</td>
-</tr>
-<tr>
-<td>option</td>
-<td>An optional object specifying options.</td>
-</tr>
-<tr>
-<td>option.leading</td>
-<td>Specify invoking <code>func</code> on the leading edge of the timeout. Default: <code>false</code>.</td>
-</tr>
-<tr>
-<td>option.maxWait</td>
-<td>The maximum time <code>func</code> is allowed to be delayed before it&rsquo;s invoked. Default: <code>0</code> (not specified).</td>
-</tr>
-<tr>
-<td>option.trailing</td>
-<td>Specify invoking <code>func</code> on the trailing edge of the timeout. Default: <code>true</code>.</td>
-</tr>
-</tbody>
+	<thead>
+			<tr>
+					<th>Item</th>
+					<th>Description</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>func</td>
+					<td>The function to be rate-limited.</td>
+			</tr>
+			<tr>
+					<td>wait</td>
+					<td>The number of milliseconds to delay invoking <code>func</code>. If <code>func</code> is invoked again during the delay, the timer is reset.</td>
+			</tr>
+			<tr>
+					<td>option</td>
+					<td>An optional object specifying options.</td>
+			</tr>
+			<tr>
+					<td>option.leading</td>
+					<td>Specify invoking <code>func</code> on the leading edge of the timeout. Default: <code>false</code>.</td>
+			</tr>
+			<tr>
+					<td>option.maxWait</td>
+					<td>The maximum time <code>func</code> is allowed to be delayed before it&rsquo;s invoked. Default: <code>0</code> (not specified).</td>
+			</tr>
+			<tr>
+					<td>option.trailing</td>
+					<td>Specify invoking <code>func</code> on the trailing edge of the timeout. Default: <code>true</code>.</td>
+			</tr>
+	</tbody>
 </table>
 <p>In other words, if called with the default options, <code>debounce</code> will wait for the specified time after being called and then fire.<br>
 Since <code>maxWait</code> is not specified, if it continues to be called during the wait time, the process will never fire.</p>
@@ -128,34 +136,34 @@ Since <code>maxWait</code> is not specified, if it continues to be called during
 <pre tabindex="0"><code>_.throttle(func, [wait=0], [options={}])
 </code></pre><p>The details of each item are as follows:</p>
 <table>
-<thead>
-<tr>
-<th>Item</th>
-<th>Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>func</td>
-<td>The function to be rate-limited.</td>
-</tr>
-<tr>
-<td>wait</td>
-<td>The number of milliseconds to throttle invocations to at most once every <code>wait</code> milliseconds.</td>
-</tr>
-<tr>
-<td>option</td>
-<td>An optional object specifying options.</td>
-</tr>
-<tr>
-<td>option.leading</td>
-<td>Specify invoking <code>func</code> on the leading edge of the timeout. Default: <code>true</code>.</td>
-</tr>
-<tr>
-<td>option.trailing</td>
-<td>Specify invoking <code>func</code> on the trailing edge of the timeout. Default: <code>true</code>.</td>
-</tr>
-</tbody>
+	<thead>
+			<tr>
+					<th>Item</th>
+					<th>Description</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>func</td>
+					<td>The function to be rate-limited.</td>
+			</tr>
+			<tr>
+					<td>wait</td>
+					<td>The number of milliseconds to throttle invocations to at most once every <code>wait</code> milliseconds.</td>
+			</tr>
+			<tr>
+					<td>option</td>
+					<td>An optional object specifying options.</td>
+			</tr>
+			<tr>
+					<td>option.leading</td>
+					<td>Specify invoking <code>func</code> on the leading edge of the timeout. Default: <code>true</code>.</td>
+			</tr>
+			<tr>
+					<td>option.trailing</td>
+					<td>Specify invoking <code>func</code> on the trailing edge of the timeout. Default: <code>true</code>.</td>
+			</tr>
+	</tbody>
 </table>
 <p>The options are almost the same as <code>debounce</code>, but the default for <code>leading</code> is <code>true</code> and <code>maxWait</code> is not specified.</p>
 <p>Looking at the source code of <code>throttle</code>, you can see that <code>throttle</code> is simply calling <code>debounce</code> with specified options.<br>
@@ -185,10 +193,10 @@ If it&rsquo;s a process that you don&rsquo;t want to run too many times, <code>d
 I thought it might be better to set the options of <code>debounce</code> to achieve the desired behavior.</p>
 <p>For example, if you want the process to run without delay when clicked, and you want the process to run only once even if clicked rapidly or continuously at regular intervals,<br>
 it seems that setting the <code>leading</code> option to <code>true</code> and the <code>trailing</code> option to <code>false</code> would be appropriate.</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#a6e22e">_</span>.<span style="color:#a6e22e">debounce</span>(<span style="color:#a6e22e">callback</span>, <span style="color:#a6e22e">wait</span>, {<span style="color:#a6e22e">leading</span><span style="color:#f92672">:</span> <span style="color:#66d9ef">true</span>, <span style="color:#a6e22e">trailing</span><span style="color:#f92672">:</span> <span style="color:#66d9ef">false</span>})
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-javascript" data-lang="javascript"><span style="display:flex"><span><span style="color:#a6e22e">_</span>.<span style="color:#a6e22e">debounce</span>(<span style="color:#a6e22e">callback</span>, <span style="color:#a6e22e">wait</span>, {<span style="color:#a6e22e">leading</span><span style="color:#f92672">:</span> <span style="color:#66d9ef">true</span>, <span style="color:#a6e22e">trailing</span><span style="color:#f92672">:</span> <span style="color:#66d9ef">false</span>})
 </span></span></code></pre></div><p>If you want the process to run periodically when clicking continuously at regular intervals, you should use <code>throttle</code> instead of <code>debounce</code>.</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#a6e22e">_</span>.<span style="color:#a6e22e">throttle</span>(<span style="color:#a6e22e">callback</span>, <span style="color:#a6e22e">wait</span>, {<span style="color:#a6e22e">leading</span><span style="color:#f92672">:</span> <span style="color:#66d9ef">true</span>, <span style="color:#a6e22e">trailing</span><span style="color:#f92672">:</span> <span style="color:#66d9ef">false</span>})
-</span></span><span style="display:flex;"><span><span style="color:#75715e">// Same as: _.debounce(callback, wait, {leading: true, maxWait: wait, trailing: false})
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-javascript" data-lang="javascript"><span style="display:flex"><span><span style="color:#a6e22e">_</span>.<span style="color:#a6e22e">throttle</span>(<span style="color:#a6e22e">callback</span>, <span style="color:#a6e22e">wait</span>, {<span style="color:#a6e22e">leading</span><span style="color:#f92672">:</span> <span style="color:#66d9ef">true</span>, <span style="color:#a6e22e">trailing</span><span style="color:#f92672">:</span> <span style="color:#66d9ef">false</span>})
+</span></span><span style="display:flex"><span><span style="color:#75715e">// Same as: _.debounce(callback, wait, {leading: true, maxWait: wait, trailing: false})
 </span></span></span></code></pre></div><p>And so on, I realized that the possibilities expand depending on the specified options.</p>
 
 	</div>

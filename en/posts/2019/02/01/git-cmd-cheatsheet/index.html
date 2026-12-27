@@ -10,6 +10,12 @@
 	
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="An advanced cheat sheet for git commands">
+	<link rel="canonical" href="https://www.logical-dice.com/en/posts/2019/02/01/git-cmd-cheatsheet/">
+	<link rel="alternate" hreflang="en" href="https://www.logical-dice.com/en/posts/2019/02/01/git-cmd-cheatsheet/">
+	<link rel="alternate" hreflang="ja" href="https://www.logical-dice.com/posts/2019/02/01/git-cmd-cheatsheet/">
+	<link rel="alternate" hreflang="x-default" href="https://www.logical-dice.com/posts/2019/02/01/git-cmd-cheatsheet/">
+
 
 	<title>Git Command Cheat Sheet (Advanced)|Logical Dice Techblog</title>
 
@@ -41,6 +47,8 @@
       <a href="/en/" class="nav-title">
         <img class="header-logo" src="/images/logo-banner.jpg" alt="Logical Dice Techblog" />
       </a>
+      <a href="/posts/2019/02/01/git-cmd-cheatsheet/" class="lang-switch" lang="ja" hreflang="ja">日本語</a>
+
     </div>
   </nav>
 </header>
@@ -110,28 +118,28 @@ You can check it from the command line as well.</p>
 For ignoring whitespace in git diff, there are the b and w options,<br>
 which differ as follows:</p>
 <table>
-<thead>
-<tr>
-<th>Option</th>
-<th>Description</th>
-<th>&ldquo;a=␣b&rdquo; =&gt; &ldquo;a=␣ ␣b&rdquo;</th>
-<th>&ldquo;a=b&rdquo; =&gt; &ldquo;a=␣b&rdquo;</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>b</td>
-<td>Ignores changes in the amount of whitespace</td>
-<td>Ignored</td>
-<td>Not ignored</td>
-</tr>
-<tr>
-<td>w</td>
-<td>Ignores all whitespace</td>
-<td>Ignored</td>
-<td>Ignored</td>
-</tr>
-</tbody>
+	<thead>
+			<tr>
+					<th>Option</th>
+					<th>Description</th>
+					<th>&ldquo;a=␣b&rdquo; =&gt; &ldquo;a=␣ ␣b&rdquo;</th>
+					<th>&ldquo;a=b&rdquo; =&gt; &ldquo;a=␣b&rdquo;</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>b</td>
+					<td>Ignores changes in the amount of whitespace</td>
+					<td>Ignored</td>
+					<td>Not ignored</td>
+			</tr>
+			<tr>
+					<td>w</td>
+					<td>Ignores all whitespace</td>
+					<td>Ignored</td>
+					<td>Ignored</td>
+			</tr>
+	</tbody>
 </table>
 <p>*In the table above, &ldquo;␣&rdquo; represents a half-width space.</p>
 <h2 id="check-changes-to-a-specific-file-since-a-specific-commit">Check Changes to a Specific File Since a Specific Commit</h2>

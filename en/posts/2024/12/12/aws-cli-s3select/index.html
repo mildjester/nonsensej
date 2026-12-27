@@ -10,6 +10,12 @@
 	
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Environment aws-cli 2.7.14 Overview I needed to search through CloudFront logs stored in S3. Since Athena was not available, I used S3 Select for the search. …">
+	<link rel="canonical" href="https://www.logical-dice.com/en/posts/2024/12/12/aws-cli-s3select/">
+	<link rel="alternate" hreflang="en" href="https://www.logical-dice.com/en/posts/2024/12/12/aws-cli-s3select/">
+	<link rel="alternate" hreflang="ja" href="https://www.logical-dice.com/posts/2024/12/12/aws-cli-s3select/">
+	<link rel="alternate" hreflang="x-default" href="https://www.logical-dice.com/posts/2024/12/12/aws-cli-s3select/">
+
 
 	<title>Using AWS CLI to Search Multiple Files with S3 Select|Logical Dice Techblog</title>
 
@@ -41,6 +47,8 @@
       <a href="/en/" class="nav-title">
         <img class="header-logo" src="/images/logo-banner.jpg" alt="Logical Dice Techblog" />
       </a>
+      <a href="/posts/2024/12/12/aws-cli-s3select/" class="lang-switch" lang="ja" hreflang="ja">日本語</a>
+
     </div>
   </nav>
 </header>
@@ -64,6 +72,7 @@
 <ul>
 <li>aws-cli 2.7.14</li>
 </ul>
+<hr>
 <h2 id="overview">Overview</h2>
 <p>I needed to search through CloudFront logs stored in S3.<br>
 Since Athena was not available, I used S3 Select for the search.</p>
@@ -77,8 +86,7 @@ To handle multiple files, I integrated AWS CLI into a shell script.</p>
 <li>The AWS CLI profile is named my-aws-profile.</li>
 </ul>
 <p>Below is the completed script:</p>
-<pre tabindex="0"><code>bash
-# Step 1: Configuration
+<pre tabindex="0"><code># Step 1: Configuration
 PROFILE=&#34;my-aws-profile&#34;
 BUCKET=&#34;target-bucket-name&#34;
 PREFIX=&#34;logs-dir/AABBCCDDEE123456.2024-12-11&#34;    # Example: Searching files output on Dec 11, 2024.

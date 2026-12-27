@@ -10,6 +10,12 @@
 	
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Notes from when I rebuilt an old site using Vite.">
+	<link rel="canonical" href="https://www.logical-dice.com/en/posts/2023/02/11/vite-tutorial/">
+	<link rel="alternate" hreflang="en" href="https://www.logical-dice.com/en/posts/2023/02/11/vite-tutorial/">
+	<link rel="alternate" hreflang="ja" href="https://www.logical-dice.com/posts/2023/02/11/vite-tutorial/">
+	<link rel="alternate" hreflang="x-default" href="https://www.logical-dice.com/posts/2023/02/11/vite-tutorial/">
+
 
 	<title>Trying Out Vite|Logical Dice Techblog</title>
 
@@ -41,6 +47,8 @@
       <a href="/en/" class="nav-title">
         <img class="header-logo" src="/images/logo-banner.jpg" alt="Logical Dice Techblog" />
       </a>
+      <a href="/posts/2023/02/11/vite-tutorial/" class="lang-switch" lang="ja" hreflang="ja">日本語</a>
+
     </div>
   </nav>
 </header>
@@ -65,7 +73,7 @@ It was created by Evan You, the developer of Vue.js, and seems easy to get start
 <a href="https://vitejs.dev/">https://vitejs.dev/</a></p>
 <p>I had an old site that could no longer compile, so I decided to switch to Vite.<br>
 The site itself is simple—it consists of only a single page, and the main requirement is compiling JavaScript and Sass.</p>
-<h1 id="creating-a-vite-project">Creating a Vite Project</h1>
+<h2 id="creating-a-vite-project">Creating a Vite Project</h2>
 <p>First, create a new Vite project using the following command:</p>
 <pre tabindex="0"><code>$ npm create vite@latest
 </code></pre><p>It will ask for confirmation, so enter <strong>&ldquo;y&rdquo;</strong>.</p>
@@ -116,12 +124,12 @@ package-lock.json
 package.json
 public/
 style.css
-</code></pre><h1 id="installing-sass">Installing Sass</h1>
+</code></pre><h2 id="installing-sass">Installing Sass</h2>
 <p>Vite does not support Sass by default, so install it separately:</p>
 <pre tabindex="0"><code>$ npm add -D sass
-</code></pre><h1 id="integrating-an-existing-site-with-vite">Integrating an Existing Site with Vite</h1>
+</code></pre><h2 id="integrating-an-existing-site-with-vite">Integrating an Existing Site with Vite</h2>
 <p>Now, I&rsquo;ll migrate an existing site into the Vite project.</p>
-<h2 id="editing-indexhtml">Editing index.html</h2>
+<h3 id="editing-indexhtml">Editing index.html</h3>
 <p>First, modify <code>index.html</code> to include the page template (HTML structure).<br>
 Instead of manually linking compiled JavaScript and CSS, just include <code>main.js</code> at the bottom of the <code>&lt;body&gt;</code>.</p>
 <p>Any CSS files placed in the <code>public</code> directory (explained later) should be explicitly linked.</p>

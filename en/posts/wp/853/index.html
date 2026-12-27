@@ -10,6 +10,12 @@
 	
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="■Environment CentOS 7.4 AIDE 0.15.1 Install the intrusion detection tool AIDE and send the scan results to Slack…">
+	<link rel="canonical" href="https://www.logical-dice.com/en/posts/wp/853/">
+	<link rel="alternate" hreflang="en" href="https://www.logical-dice.com/en/posts/wp/853/">
+	<link rel="alternate" hreflang="ja" href="https://www.logical-dice.com/posts/wp/853/">
+	<link rel="alternate" hreflang="x-default" href="https://www.logical-dice.com/posts/wp/853/">
+
 
 	<title>[CentOS] Sending Slack Notifications on Intrusion Detection|Logical Dice Techblog</title>
 
@@ -41,6 +47,8 @@
       <a href="/en/" class="nav-title">
         <img class="header-logo" src="/images/logo-banner.jpg" alt="Logical Dice Techblog" />
       </a>
+      <a href="/posts/wp/853/" class="lang-switch" lang="ja" hreflang="ja">日本語</a>
+
     </div>
   </nav>
 </header>
@@ -113,38 +121,38 @@ payload=&#34;payload={\&#34;channel\&#34;: \&#34;${TO//\&#34;/\\\&#34;}\&#34;, \
 curl -m 30 --data-urlencode &#34;${payload}&#34; $URL -A &#39;zabbix-slack-alertscript / https://github.com/ericoc/zabbix-slack-alertscript&#39;  
 </code></pre><p>The script settings are as follows.</p>
 <table>
-<thead>
-<tr>
-<th>Item</th>
-<th>Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>LOGFILE</td>
-<td>Log file where AIDE scan results are written.</td>
-</tr>
-<tr>
-<td>AIDEDIR</td>
-<td>AIDE&rsquo;s directory. Match it to the settings in <code>aide.conf</code>.</td>
-</tr>
-<tr>
-<td>URL</td>
-<td>URL of Slack&rsquo;s &ldquo;Incoming WebHooks&rdquo;. See <a href="https://slack.com/apps/A0F7XDUAZ-incoming-webhooks" rel="noopener" target="_blank">here</a> for details.</td>
-</tr>
-<tr>
-<td>TO</td>
-<td>Slack channel to send the message to</td>
-</tr>
-<tr>
-<td>EMOJI</td>
-<td>Emoji displayed in Slack</td>
-</tr>
-<tr>
-<td>NAME</td>
-<td>Name displayed in Slack</td>
-</tr>
-</tbody>
+	<thead>
+			<tr>
+					<th>Item</th>
+					<th>Description</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>LOGFILE</td>
+					<td>Log file where AIDE scan results are written.</td>
+			</tr>
+			<tr>
+					<td>AIDEDIR</td>
+					<td>AIDE&rsquo;s directory. Match it to the settings in <code>aide.conf</code>.</td>
+			</tr>
+			<tr>
+					<td>URL</td>
+					<td>URL of Slack&rsquo;s &ldquo;Incoming WebHooks&rdquo;. See <a href="https://slack.com/apps/A0F7XDUAZ-incoming-webhooks" rel="noopener" target="_blank">here</a> for details.</td>
+			</tr>
+			<tr>
+					<td>TO</td>
+					<td>Slack channel to send the message to</td>
+			</tr>
+			<tr>
+					<td>EMOJI</td>
+					<td>Emoji displayed in Slack</td>
+			</tr>
+			<tr>
+					<td>NAME</td>
+					<td>Name displayed in Slack</td>
+			</tr>
+	</tbody>
 </table>
 <p>Run the script once a day with cron. <br>
 Here is an example cron entry.</p>

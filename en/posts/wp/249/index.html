@@ -10,6 +10,12 @@
 	
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="These days nginx is on the rise, but this is about Apache. I got stuck a bit, so here’s a note. ■Environment CentOS 6.6 httpd …">
+	<link rel="canonical" href="https://www.logical-dice.com/en/posts/wp/249/">
+	<link rel="alternate" hreflang="en" href="https://www.logical-dice.com/en/posts/wp/249/">
+	<link rel="alternate" hreflang="ja" href="https://www.logical-dice.com/posts/wp/249/">
+	<link rel="alternate" hreflang="x-default" href="https://www.logical-dice.com/posts/wp/249/">
+
 
 	<title>[Apache] Keeping GET Parameters in .htaccess Rewrites|Logical Dice Techblog</title>
 
@@ -41,6 +47,8 @@
       <a href="/en/" class="nav-title">
         <img class="header-logo" src="/images/logo-banner.jpg" alt="Logical Dice Techblog" />
       </a>
+      <a href="/posts/wp/249/" class="lang-switch" lang="ja" hreflang="ja">日本語</a>
+
     </div>
   </nav>
 </header>
@@ -70,15 +78,15 @@ if you write it as follows, the GET parameters are dropped on redirect.</p>
 <pre tabindex="0"><code>RewriteEngine on}  
 RewriteBase /  
 RewriteRule ^api.php(.*)$ api2.php$1  
-</code></pre><p>For example, accessing &ldquo;<a href="https://sample.com/api.php?name=tanaka\"">https://sample.com/api.php?name=tanaka"</a> with this<br>
+</code></pre><p>For example, accessing &ldquo;<a href="https://sample.com/api.php?name=tanaka%22">https://sample.com/api.php?name=tanaka"</a> with this<br>
 redirects to &ldquo;<a href="https://sample.com/api2.php%22">https://sample.com/api2.php"</a>.</p>
 <p>To handle GET parameters in a rewrite, use &ldquo;RewriteCond&rdquo; as follows.</p>
 <pre tabindex="0"><code>RewriteEngine on  
 RewriteBase /  
 RewriteCond %{QUERY_STRING} (.*)$  
 RewriteRule ^api.php$ api2.php?%1  
-</code></pre><p>Now accessing &ldquo;<a href="https://sample.com/api.php?name=tanaka\"">https://sample.com/api.php?name=tanaka"</a><br>
-redirects to &ldquo;<a href="https://sample.com/api2.php?name=tanaka\"">https://sample.com/api2.php?name=tanaka"</a>.<br>
+</code></pre><p>Now accessing &ldquo;<a href="https://sample.com/api.php?name=tanaka%22">https://sample.com/api.php?name=tanaka"</a><br>
+redirects to &ldquo;<a href="https://sample.com/api2.php?name=tanaka%22">https://sample.com/api2.php?name=tanaka"</a>.<br>
 *Note that the right side of the RewriteRule uses &ldquo;%1&rdquo;, not &ldquo;$1&rdquo;. Don&rsquo;t mix them up.</p>
 <p>What&rsquo;s happening is that the GET parameters matching the regex specified for &ldquo;QUERY_STRING&rdquo; in RewriteCond<br>
 are stored in % variables.<br>
@@ -87,8 +95,8 @@ For example, you can also write:</p>
 RewriteBase /  
 RewriteCond %{QUERY_STRING} name=(.*)$  
 RewriteRule ^api.php$ api2.php?onamae=%1  
-</code></pre><p>Now accessing &ldquo;<a href="https://sample.com/api.php?name=tanaka\"">https://sample.com/api.php?name=tanaka"</a><br>
-redirects to &ldquo;<a href="https://sample.com/api2.php?onamae=tanaka\"">https://sample.com/api2.php?onamae=tanaka"</a>.</p>
+</code></pre><p>Now accessing &ldquo;<a href="https://sample.com/api.php?name=tanaka%22">https://sample.com/api.php?name=tanaka"</a><br>
+redirects to &ldquo;<a href="https://sample.com/api2.php?onamae=tanaka%22">https://sample.com/api2.php?onamae=tanaka"</a>.</p>
 <p>You can also capture multiple parameters with a regex, so if you write</p>
 <pre tabindex="0"><code>RewriteCond %{QUERY_STRING} param1=([a-z]+)&amp;amp;param2=([a-z]+)&amp;amp;param3=([a-z]+)$  
 </code></pre><p>you can get param1 as &ldquo;%1&rdquo;, param2 as &ldquo;%2&rdquo;, and param3 as &ldquo;%3&rdquo;.</p>

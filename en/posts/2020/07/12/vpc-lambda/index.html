@@ -10,6 +10,12 @@
 	
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Putting AWS Lambda in a VPC normally prevents external access, so here are my notes on configuring it.">
+	<link rel="canonical" href="https://www.logical-dice.com/en/posts/2020/07/12/vpc-lambda/">
+	<link rel="alternate" hreflang="en" href="https://www.logical-dice.com/en/posts/2020/07/12/vpc-lambda/">
+	<link rel="alternate" hreflang="ja" href="https://www.logical-dice.com/posts/2020/07/12/vpc-lambda/">
+	<link rel="alternate" hreflang="x-default" href="https://www.logical-dice.com/posts/2020/07/12/vpc-lambda/">
+
 
 	<title>Allowing AWS Lambda to Access Both a Database and External Services|Logical Dice Techblog</title>
 
@@ -41,6 +47,8 @@
       <a href="/en/" class="nav-title">
         <img class="header-logo" src="/images/logo-banner.jpg" alt="Logical Dice Techblog" />
       </a>
+      <a href="/posts/2020/07/12/vpc-lambda/" class="lang-switch" lang="ja" hreflang="ja">日本語</a>
+
     </div>
   </nav>
 </header>
@@ -77,42 +85,42 @@ For ① and ②, you can reuse existing resources if you already have them.</p>
 ⑤ Create a new route table and associate it with the public subnet.<br>
 　Once created, add the following route.</p>
 <table>
-<thead>
-<tr>
-<th>Item</th>
-<th>Value</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Destination</td>
-<td>0.0.0.0/0</td>
-</tr>
-<tr>
-<td>Target</td>
-<td>The internet gateway from ②</td>
-</tr>
-</tbody>
+	<thead>
+			<tr>
+					<th>Item</th>
+					<th>Value</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>Destination</td>
+					<td>0.0.0.0/0</td>
+			</tr>
+			<tr>
+					<td>Target</td>
+					<td>The internet gateway from ②</td>
+			</tr>
+	</tbody>
 </table>
 <p>⑥ Create another new route table and associate it with the private subnet.<br>
 　Once created, add the following route.</p>
 <table>
-<thead>
-<tr>
-<th>Item</th>
-<th>Value</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Destination</td>
-<td>0.0.0.0/0</td>
-</tr>
-<tr>
-<td>Target</td>
-<td>The NAT gateway from ④</td>
-</tr>
-</tbody>
+	<thead>
+			<tr>
+					<th>Item</th>
+					<th>Value</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>Destination</td>
+					<td>0.0.0.0/0</td>
+			</tr>
+			<tr>
+					<td>Target</td>
+					<td>The NAT gateway from ④</td>
+			</tr>
+	</tbody>
 </table>
 <p>That&rsquo;s it for the VPC configuration.<br>
 If you add the Lambda function to the private subnet created here, it can access both RDS and external services.</p>

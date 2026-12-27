@@ -10,6 +10,12 @@
 	
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Steps to deploy by running AWS CodeDeploy from GitHub Actions.">
+	<link rel="canonical" href="https://www.logical-dice.com/en/posts/2020/03/15/github-actions-deploy/">
+	<link rel="alternate" hreflang="en" href="https://www.logical-dice.com/en/posts/2020/03/15/github-actions-deploy/">
+	<link rel="alternate" hreflang="ja" href="https://www.logical-dice.com/posts/2020/03/15/github-actions-deploy/">
+	<link rel="alternate" hreflang="x-default" href="https://www.logical-dice.com/posts/2020/03/15/github-actions-deploy/">
+
 
 	<title>Running AWS CodeDeploy from GitHub Actions|Logical Dice Techblog</title>
 
@@ -41,6 +47,8 @@
       <a href="/en/" class="nav-title">
         <img class="header-logo" src="/images/logo-banner.jpg" alt="Logical Dice Techblog" />
       </a>
+      <a href="/posts/2020/03/15/github-actions-deploy/" class="lang-switch" lang="ja" hreflang="ja">日本語</a>
+
     </div>
   </nav>
 </header>
@@ -75,22 +83,22 @@ CircleCI isn&rsquo;t used here, so refer only to the &ldquo;IAM preparation&rdqu
 <img src="https://www.logical-dice.com/images/2020/03/github-actions-deploy-001.png" /></p>
 <p>On the Secrets screen, set the following two.</p>
 <table>
-<thead>
-<tr>
-<th>Name</th>
-<th>Value</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>AWS_ACCESS_KEY_ID</td>
-<td>IAM access key ID</td>
-</tr>
-<tr>
-<td>AWS_SECRET_ACCESS_KEY</td>
-<td>IAM secret access key</td>
-</tr>
-</tbody>
+	<thead>
+			<tr>
+					<th>Name</th>
+					<th>Value</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>AWS_ACCESS_KEY_ID</td>
+					<td>IAM access key ID</td>
+			</tr>
+			<tr>
+					<td>AWS_SECRET_ACCESS_KEY</td>
+					<td>IAM secret access key</td>
+			</tr>
+	</tbody>
 </table>
 <h3 id="github-actions-configuration">GitHub Actions Configuration</h3>
 <p>Open the &ldquo;Actions&rdquo; tab on the GitHub page of the repository you want to deploy,<br>
@@ -122,30 +130,30 @@ I previously wrote main.yml based on the following, but as of November 2020 it n
 </blockquote>
 <p>Replace the following parts to match your own environment.</p>
 <table>
-<thead>
-<tr>
-<th>String to replace</th>
-<th>Value to set</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>※APP_NAME※</td>
-<td>Application name configured in CodeDeploy</td>
-</tr>
-<tr>
-<td>※GROUP_NAME※</td>
-<td>Deployment group name configured in CodeDeploy</td>
-</tr>
-<tr>
-<td>※REPO※</td>
-<td>GitHub repository to deploy (&ldquo;username/repository&rdquo; format)</td>
-</tr>
-<tr>
-<td>※REGION※</td>
-<td>AWS region to run CodeDeploy in (e.g. ap-northeast-1)</td>
-</tr>
-</tbody>
+	<thead>
+			<tr>
+					<th>String to replace</th>
+					<th>Value to set</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>※APP_NAME※</td>
+					<td>Application name configured in CodeDeploy</td>
+			</tr>
+			<tr>
+					<td>※GROUP_NAME※</td>
+					<td>Deployment group name configured in CodeDeploy</td>
+			</tr>
+			<tr>
+					<td>※REPO※</td>
+					<td>GitHub repository to deploy (&ldquo;username/repository&rdquo; format)</td>
+			</tr>
+			<tr>
+					<td>※REGION※</td>
+					<td>AWS region to run CodeDeploy in (e.g. ap-northeast-1)</td>
+			</tr>
+	</tbody>
 </table>
 <p>Once written, commit it.<br>
 After committing, the GitHub Action runs for that commit, so check that it completes successfully.<br>

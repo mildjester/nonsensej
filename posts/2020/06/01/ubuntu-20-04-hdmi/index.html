@@ -10,6 +10,12 @@
 	
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="ThinkpadにUbuntu 20.04を入れるとHDMIケーブルを挿したまま起動できなくなったので対応しました。">
+	<link rel="canonical" href="https://www.logical-dice.com/posts/2020/06/01/ubuntu-20-04-hdmi/">
+	<link rel="alternate" hreflang="en" href="https://www.logical-dice.com/en/posts/2020/06/01/ubuntu-20-04-hdmi/">
+	<link rel="alternate" hreflang="ja" href="https://www.logical-dice.com/posts/2020/06/01/ubuntu-20-04-hdmi/">
+	<link rel="alternate" hreflang="x-default" href="https://www.logical-dice.com/posts/2020/06/01/ubuntu-20-04-hdmi/">
+
 
 	<title>ThinkpadにHDMIケーブルを接続したままUbuntu 20.04を起動する|Logical Dice 技術ブログ</title>
 
@@ -41,6 +47,8 @@
       <a href="/" class="nav-title">
         <img class="header-logo" src="/images/logo-banner.jpg" alt="Logical Dice 技術ブログ" />
       </a>
+      <a href="/en/posts/2020/06/01/ubuntu-20-04-hdmi/" class="lang-switch" lang="en" hreflang="en">English</a>
+
     </div>
   </nav>
 </header>
@@ -65,7 +73,7 @@
 <hr>
 <h2 id="参考">参考</h2>
 <ul>
-<li><a href="https://bugs.launchpad.net/ubuntu/+source/linux/+bug/1874194">ubuntu バグフォーラム</a></li>
+<li><a href="https://bugs.launchpad.net/ubuntu/&#43;source/linux/&#43;bug/1874194">ubuntu バグフォーラム</a></li>
 <li><a href="https://wiki.ubuntu.com/Kernel/KernelBootParameters">ubuntu wiki</a></li>
 </ul>
 <hr>
@@ -73,7 +81,7 @@
 HDMIケーブルを挿したままPCを起動する事ができなくなった話を書きました。<br>
 Linuxカーネルを書き換えれば動くような話もあったのですが、それはやりたくなかったので放置していました。</p>
 <p>2020/6/1現在、ubuntu公式の対応はまだされていないようなのですが、
-<a href="https://bugs.launchpad.net/ubuntu/+source/linux/+bug/1874194">ubuntuのバグ報告フォーラム</a>にて
+<a href="https://bugs.launchpad.net/ubuntu/&#43;source/linux/&#43;bug/1874194">ubuntuのバグ報告フォーラム</a>にて
 『quiet splashを無効化したらいけた！』という書き込みが5/29にされていました。<br>
 試してみたら確かに動いたので手順を記載します。</p>
 <h2 id="grub設定を変更する">grub設定を変更する</h2>

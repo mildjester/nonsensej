@@ -10,6 +10,12 @@
 	
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Notes from tuning Apache">
+	<link rel="canonical" href="https://www.logical-dice.com/en/posts/2019/02/15/apache-tuning/">
+	<link rel="alternate" hreflang="en" href="https://www.logical-dice.com/en/posts/2019/02/15/apache-tuning/">
+	<link rel="alternate" hreflang="ja" href="https://www.logical-dice.com/posts/2019/02/15/apache-tuning/">
+	<link rel="alternate" hreflang="x-default" href="https://www.logical-dice.com/posts/2019/02/15/apache-tuning/">
+
 
 	<title>Keeping Apache from Eating Up All Server Memory|Logical Dice Techblog</title>
 
@@ -41,6 +47,8 @@
       <a href="/en/" class="nav-title">
         <img class="header-logo" src="/images/logo-banner.jpg" alt="Logical Dice Techblog" />
       </a>
+      <a href="/posts/2019/02/15/apache-tuning/" class="lang-switch" lang="ja" hreflang="ja">日本語</a>
+
     </div>
   </nav>
 </header>
@@ -87,26 +95,26 @@ Use the following one-liner (in MB):</p>
 sum=804.273 cnt=20 ave=40.2137
 </code></pre><p>The output means the following:</p>
 <table>
-<thead>
-<tr>
-<th>Item</th>
-<th>Meaning</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>sum</td>
-<td>Total memory currently used by httpd child processes</td>
-</tr>
-<tr>
-<td>cnt</td>
-<td>Number of httpd child processes</td>
-</tr>
-<tr>
-<td>ave</td>
-<td>Average memory used by one httpd child process</td>
-</tr>
-</tbody>
+	<thead>
+			<tr>
+					<th>Item</th>
+					<th>Meaning</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>sum</td>
+					<td>Total memory currently used by httpd child processes</td>
+			</tr>
+			<tr>
+					<td>cnt</td>
+					<td>Number of httpd child processes</td>
+			</tr>
+			<tr>
+					<td>ave</td>
+					<td>Average memory used by one httpd child process</td>
+			</tr>
+	</tbody>
 </table>
 <h4 id="note">*Note</h4>
 <p>The server&rsquo;s total memory usage can also be obtained from /proc/meminfo mentioned above or the free command,<br>

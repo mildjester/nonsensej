@@ -10,6 +10,12 @@
 	
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Apacheのチューニングをした際のメモです">
+	<link rel="canonical" href="https://www.logical-dice.com/posts/2019/02/15/apache-tuning/">
+	<link rel="alternate" hreflang="en" href="https://www.logical-dice.com/en/posts/2019/02/15/apache-tuning/">
+	<link rel="alternate" hreflang="ja" href="https://www.logical-dice.com/posts/2019/02/15/apache-tuning/">
+	<link rel="alternate" hreflang="x-default" href="https://www.logical-dice.com/posts/2019/02/15/apache-tuning/">
+
 
 	<title>Apacheにサーバーのメモリを食い尽くさせない|Logical Dice 技術ブログ</title>
 
@@ -41,6 +47,8 @@
       <a href="/" class="nav-title">
         <img class="header-logo" src="/images/logo-banner.jpg" alt="Logical Dice 技術ブログ" />
       </a>
+      <a href="/en/posts/2019/02/15/apache-tuning/" class="lang-switch" lang="en" hreflang="en">English</a>
+
     </div>
   </nav>
 </header>
@@ -87,26 +95,26 @@ sum=919.656
 sum=804.273 cnt=20 ave=40.2137
 </code></pre><p>出力結果は以下のようにしています。</p>
 <table>
-<thead>
-<tr>
-<th>項目</th>
-<th>意味</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>sum</td>
-<td>現時点のhttpd子プロセスが使っている総メモリ</td>
-</tr>
-<tr>
-<td>cnt</td>
-<td>httpd子プロセスの数</td>
-</tr>
-<tr>
-<td>ave</td>
-<td>httpd子プロセス１つが利用している平均メモリ</td>
-</tr>
-</tbody>
+	<thead>
+			<tr>
+					<th>項目</th>
+					<th>意味</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>sum</td>
+					<td>現時点のhttpd子プロセスが使っている総メモリ</td>
+			</tr>
+			<tr>
+					<td>cnt</td>
+					<td>httpd子プロセスの数</td>
+			</tr>
+			<tr>
+					<td>ave</td>
+					<td>httpd子プロセス１つが利用している平均メモリ</td>
+			</tr>
+	</tbody>
 </table>
 <h4 id="補足">※補足</h4>
 <p>サーバー全体のメモリ使用量は前述の/proc/meminfoやfreeコマンドからでも出せるのですが<br>

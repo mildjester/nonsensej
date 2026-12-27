@@ -10,6 +10,12 @@
 	
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Environment Amazon Linux 2023.5.20240819 Overview I upgraded the kernel of AmazonLinux2023 and downgraded some tools that stopped working. This is a record of …">
+	<link rel="canonical" href="https://www.logical-dice.com/en/posts/2024/08/24/al2023-kernel-downgrade/">
+	<link rel="alternate" hreflang="en" href="https://www.logical-dice.com/en/posts/2024/08/24/al2023-kernel-downgrade/">
+	<link rel="alternate" hreflang="ja" href="https://www.logical-dice.com/posts/2024/08/24/al2023-kernel-downgrade/">
+	<link rel="alternate" hreflang="x-default" href="https://www.logical-dice.com/posts/2024/08/24/al2023-kernel-downgrade/">
+
 
 	<title>Downgrading the AmazonLinux2023 kernel|Logical Dice Techblog</title>
 
@@ -41,6 +47,8 @@
       <a href="/en/" class="nav-title">
         <img class="header-logo" src="/images/logo-banner.jpg" alt="Logical Dice Techblog" />
       </a>
+      <a href="/posts/2024/08/24/al2023-kernel-downgrade/" class="lang-switch" lang="ja" hreflang="ja">日本語</a>
+
     </div>
   </nav>
 </header>
@@ -95,36 +103,32 @@ You can also remove a specific version by using “package name - version”.</p
 First, downgrade and reboot.</p>
 <pre tabindex="0"><code>$ sudo dnf downgrade kernel
 $ sudo reboot
-</code></pre><p>After rebooting, check the kernel.  ```
-$ uname -r
-6.1.92-99.174.amzn2023.x86_64</p>
-<pre tabindex="0"><code>
-I went back too far.  
-It appears that if I don&#39;t specify the version, I go back as far as I can go back.  
-
-So, update to the version you are aiming for.  
-You cannot upgrade without deleting the relevant version once, so once you have a version newer than the current version, delete it.
-</code></pre><p>$ sudo dnf remove kernel-6.1.96-102.177.amzn2023
-$ sudo dnf remove kernel-6.1.102-111.182.amzn2023</p>
-<pre tabindex="0"><code>
-Update and reboot.  
-At this time, specify the OS version in the releasever so that it is not too new again.  
-I thought later that I only needed to specify the kernel version.  
-</code></pre><p>$ sudo dnf list kernel &ndash;releasever=2023.5.20240708
+</code></pre><p>After rebooting, check the kernel.</p>
+<pre tabindex="0"><code>$ uname -r
+6.1.92-99.174.amzn2023.x86_64
+</code></pre><p>I went back too far.<br>
+It appears that if I don&rsquo;t specify the version, I go back as far as I can go back.</p>
+<p>So, update to the version you are aiming for.<br>
+You cannot upgrade without deleting the relevant version once, so once you have a version newer than the current version, delete it.</p>
+<pre tabindex="0"><code>$ sudo dnf remove kernel-6.1.96-102.177.amzn2023
+$ sudo dnf remove kernel-6.1.102-111.182.amzn2023
+</code></pre><p>Update and reboot.<br>
+At this time, specify the OS version in the releasever so that it is not too new again.<br>
+I thought later that I only needed to specify the kernel version.</p>
+<pre tabindex="0"><code>$ sudo dnf list kernel --releasever=2023.5.20240708
 kernel.x86_64   6.1.92-99.174 amzn2023     @amazonlinux
 kernel.x86_64   6.1.96-102.177.amzn2023    @amazonlinux
-↑Check that the version you are aiming for is the latest. If not, change the releasever.</p>
-<p>$ sudo dnf update kernel &ndash;releasever=2023.5.20240708
-$ sudo reboot</p>
-<pre tabindex="0"><code>
-Please refer to the AL2023 release notes and other information for the version to be specified in the releasever.  
-https://docs.aws.amazon.com/linux/al2023/release-notes/relnotes.html  
+↑Check that the version you are aiming for is the latest. If not, change the releasever.
 
 
-After rebooting, I checked the kernel and found it was safely at the targeted version.  
-</code></pre><p>$ uname -r
-6.1.96-102.177.amzn2023.x86_64</p>
-<pre tabindex="0"><code></code></pre>
+$ sudo dnf update kernel --releasever=2023.5.20240708
+$ sudo reboot
+</code></pre><p>Please refer to the AL2023 release notes and other information for the version to be specified in the releasever.<br>
+<a href="https://docs.aws.amazon.com/linux/al2023/release-notes/relnotes.html">https://docs.aws.amazon.com/linux/al2023/release-notes/relnotes.html</a></p>
+<p>After rebooting, I checked the kernel and found it was safely at the targeted version.</p>
+<pre tabindex="0"><code>$ uname -r
+6.1.96-102.177.amzn2023.x86_64
+</code></pre>
 	</div>
 </main>
 

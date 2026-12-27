@@ -10,6 +10,12 @@
 	
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="After installing Ubuntu 20.04 on my ThinkPad, it would no longer boot with an HDMI cable plugged in, so I fixed it.">
+	<link rel="canonical" href="https://www.logical-dice.com/en/posts/2020/06/01/ubuntu-20-04-hdmi/">
+	<link rel="alternate" hreflang="en" href="https://www.logical-dice.com/en/posts/2020/06/01/ubuntu-20-04-hdmi/">
+	<link rel="alternate" hreflang="ja" href="https://www.logical-dice.com/posts/2020/06/01/ubuntu-20-04-hdmi/">
+	<link rel="alternate" hreflang="x-default" href="https://www.logical-dice.com/posts/2020/06/01/ubuntu-20-04-hdmi/">
+
 
 	<title>Booting Ubuntu 20.04 on a ThinkPad with an HDMI Cable Connected|Logical Dice Techblog</title>
 
@@ -41,6 +47,8 @@
       <a href="/en/" class="nav-title">
         <img class="header-logo" src="/images/logo-banner.jpg" alt="Logical Dice Techblog" />
       </a>
+      <a href="/posts/2020/06/01/ubuntu-20-04-hdmi/" class="lang-switch" lang="ja" hreflang="ja">日本語</a>
+
     </div>
   </nav>
 </header>
@@ -65,7 +73,7 @@
 <hr>
 <h2 id="references">References</h2>
 <ul>
-<li><a href="https://bugs.launchpad.net/ubuntu/+source/linux/+bug/1874194">ubuntu bug forum</a></li>
+<li><a href="https://bugs.launchpad.net/ubuntu/&#43;source/linux/&#43;bug/1874194">ubuntu bug forum</a></li>
 <li><a href="https://wiki.ubuntu.com/Kernel/KernelBootParameters">ubuntu wiki</a></li>
 </ul>
 <hr>
@@ -73,7 +81,7 @@
 I could no longer boot the PC with an HDMI cable plugged in.<br>
 There were reports that rewriting the Linux kernel would make it work, but I didn&rsquo;t want to do that, so I left it alone.</p>
 <p>As of 2020/6/1, there seems to be no official fix from Ubuntu yet, but
-on the <a href="https://bugs.launchpad.net/ubuntu/+source/linux/+bug/1874194">Ubuntu bug report forum</a>
+on the <a href="https://bugs.launchpad.net/ubuntu/&#43;source/linux/&#43;bug/1874194">Ubuntu bug report forum</a>
 someone posted on 5/29 that &ldquo;disabling quiet splash made it work!&rdquo;<br>
 I tried it and it did work, so here are the steps.</p>
 <h2 id="changing-the-grub-settings">Changing the grub Settings</h2>

@@ -10,6 +10,12 @@
 	
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="How to notify Slack of emails received in Gmail using Google Apps Script.">
+	<link rel="canonical" href="https://www.logical-dice.com/en/posts/2020/03/10/gas-gmail-slack/">
+	<link rel="alternate" hreflang="en" href="https://www.logical-dice.com/en/posts/2020/03/10/gas-gmail-slack/">
+	<link rel="alternate" hreflang="ja" href="https://www.logical-dice.com/posts/2020/03/10/gas-gmail-slack/">
+	<link rel="alternate" hreflang="x-default" href="https://www.logical-dice.com/posts/2020/03/10/gas-gmail-slack/">
+
 
 	<title>Forwarding Gmail to Slack with GAS|Logical Dice Techblog</title>
 
@@ -41,6 +47,8 @@
       <a href="/en/" class="nav-title">
         <img class="header-logo" src="/images/logo-banner.jpg" alt="Logical Dice Techblog" />
       </a>
+      <a href="/posts/2020/03/10/gas-gmail-slack/" class="lang-switch" lang="ja" hreflang="ja">日本語</a>
+
     </div>
   </nav>
 </header>
@@ -141,34 +149,34 @@ Click the clock icon in the top menu.<br>
 <p>The add trigger dialog opens; enter the following and click &ldquo;Save&rdquo;.<br>
 <img src="https://www.logical-dice.com/images/2020/03/gas-gmail-slack-005.png" /></p>
 <table>
-<thead>
-<tr>
-<th>Item</th>
-<th>Value</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Choose which function to run</td>
-<td>main</td>
-</tr>
-<tr>
-<td>Choose which deployment should run</td>
-<td>Head</td>
-</tr>
-<tr>
-<td>Select event source</td>
-<td>Time-driven</td>
-</tr>
-<tr>
-<td>Select type of time based trigger</td>
-<td>Minutes timer</td>
-</tr>
-<tr>
-<td>Select minute interval</td>
-<td>Every 5 minutes</td>
-</tr>
-</tbody>
+	<thead>
+			<tr>
+					<th>Item</th>
+					<th>Value</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>Choose which function to run</td>
+					<td>main</td>
+			</tr>
+			<tr>
+					<td>Choose which deployment should run</td>
+					<td>Head</td>
+			</tr>
+			<tr>
+					<td>Select event source</td>
+					<td>Time-driven</td>
+			</tr>
+			<tr>
+					<td>Select type of time based trigger</td>
+					<td>Minutes timer</td>
+			</tr>
+			<tr>
+					<td>Select minute interval</td>
+					<td>Every 5 minutes</td>
+			</tr>
+	</tbody>
 </table>
 <p>A screen to choose the Google account to link opens; select the account whose Gmail should be read.<br>
 An alert saying &ldquo;This app isn&rsquo;t verified&rdquo; appears; click &ldquo;Advanced &gt; Go to {your app name}&rdquo; at the bottom.<br>

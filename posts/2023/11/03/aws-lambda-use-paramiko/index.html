@@ -10,6 +10,12 @@
 	
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="環境 MacBook Air M1チップ AWS SAM version 1.99.0 python 3.9 手順 他サーバーよりSFTPでファイルを取得する処理を作るためにparamikoを利用します。 AWS lambdaでparamikoを利用するためにレイヤーを利用します。 lambdaのレイヤーはDocker …">
+	<link rel="canonical" href="https://www.logical-dice.com/posts/2023/11/03/aws-lambda-use-paramiko/">
+	<link rel="alternate" hreflang="en" href="https://www.logical-dice.com/en/posts/2023/11/03/aws-lambda-use-paramiko/">
+	<link rel="alternate" hreflang="ja" href="https://www.logical-dice.com/posts/2023/11/03/aws-lambda-use-paramiko/">
+	<link rel="alternate" hreflang="x-default" href="https://www.logical-dice.com/posts/2023/11/03/aws-lambda-use-paramiko/">
+
 
 	<title>【AWS】lambdaでparamikoを使ってSFTP通信する|Logical Dice 技術ブログ</title>
 
@@ -41,6 +47,8 @@
       <a href="/" class="nav-title">
         <img class="header-logo" src="/images/logo-banner.jpg" alt="Logical Dice 技術ブログ" />
       </a>
+      <a href="/en/posts/2023/11/03/aws-lambda-use-paramiko/" class="lang-switch" lang="en" hreflang="en">English</a>
+
     </div>
   </nav>
 </header>
@@ -119,38 +127,38 @@ lambdaのレイヤーページを開き、『レイヤーの作成』をクリ�
 <p>以下入力して『作成』をクリックする。</p>
 <img src="https://www.logical-dice.com/images/2023/aws-lambda-use-paramiko002.png" style="width:700px;"/>  
 <table>
-<thead>
-<tr>
-<th>項目</th>
-<th>内容</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>名前</td>
-<td>任意のレイヤーの名前</td>
-</tr>
-<tr>
-<td>説明</td>
-<td>空で良いです。必要ならレイヤーの説明を記載してください。</td>
-</tr>
-<tr>
-<td>アップロード</td>
-<td>ラジオで『.zipファイルをアップロード』を選択し、『アップロード』よりさきほど生成したzipを選択する。</td>
-</tr>
-<tr>
-<td>互換性のあるアーキテクチャ</td>
-<td>template.yamlに記載したものと合わせてください。</td>
-</tr>
-<tr>
-<td>互換性のあるランタイム</td>
-<td>template.yamlに記載したものと合わせてください。</td>
-</tr>
-<tr>
-<td>ライセンス</td>
-<td>空で良いです。何かしらレイヤーにライセンスをつける場合は記載してください。</td>
-</tr>
-</tbody>
+	<thead>
+			<tr>
+					<th>項目</th>
+					<th>内容</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>名前</td>
+					<td>任意のレイヤーの名前</td>
+			</tr>
+			<tr>
+					<td>説明</td>
+					<td>空で良いです。必要ならレイヤーの説明を記載してください。</td>
+			</tr>
+			<tr>
+					<td>アップロード</td>
+					<td>ラジオで『.zipファイルをアップロード』を選択し、『アップロード』よりさきほど生成したzipを選択する。</td>
+			</tr>
+			<tr>
+					<td>互換性のあるアーキテクチャ</td>
+					<td>template.yamlに記載したものと合わせてください。</td>
+			</tr>
+			<tr>
+					<td>互換性のあるランタイム</td>
+					<td>template.yamlに記載したものと合わせてください。</td>
+			</tr>
+			<tr>
+					<td>ライセンス</td>
+					<td>空で良いです。何かしらレイヤーにライセンスをつける場合は記載してください。</td>
+			</tr>
+	</tbody>
 </table>
 <p>あとはlambda関数で上記レイヤーを設定し、paramikoを利用するだけです。<br>
 実装サンプルとしては以下のようになります。</p>

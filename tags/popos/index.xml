@@ -1,19 +1,24 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>PopOS on Logical Dice 技術ブログ</title>
-    <link>https://www.logical-dice.com/tags/popos/</link>
-    <description>Recent content in PopOS on Logical Dice 技術ブログ</description>
-    <generator>Hugo -- gohugo.io</generator>
-    <language>ja</language>
-    <lastBuildDate>Tue, 03 Nov 2026 00:00:00 +0000</lastBuildDate>
-    <atom:link href="https://www.logical-dice.com/tags/popos/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Pop!_OSの初期設定</title>
-      <link>https://www.logical-dice.com/posts/2026/11/03/setup-popos/</link>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>https://www.logical-dice.com/posts/2026/11/03/setup-popos/</guid>
-      <description>環境 Pop!_OS 24.04 LTS 概要 UbuntuベースのLinuxデスクトップとして「Pop!_OS」というものが最近流行り始めているようなので使ってみました。&#xA;初期設定手順 OSインストール 公式ページからインストーラーをダウンロードして、USBにブートメディアとして書き込む。&#xA;ダウンロードページ&#xA;PC起動時に作成したUSBから起動してインストールする。&#xA;日本語入力設定 参考： Pop!_OSで日本語入力を快適に行うための環境設定 - Qiita 以下のコマンドでmozcを使えるようにする。&#xA;sudo apt update sudo apt install fcitx5 fcitx5-mozc fcitx5-config-qt fcitxの設定画面では日本語で絞り込まず、mozcで検索したほうが良い。 Fcitxの設定画面でmozcの設定ができる。変換/無変換キーへのIMEオン/オフ割当もそこでできる。 PC起動時はなぜか日本語入力できない。タスクバーの入力アイコンから再起動をすると日本語が入力できるようになる。 デュアルブート時の時刻ずれ解消 以下コマンドで解消される。&#xA;sudo timedatectl set-local-rtc 1 なぜか、たまに再度狂ってしまう時がある。再度上記を実行すれば治る。恒久対処法は探し中。&#xA;タッチパッド無効化 Pop!_OSの設定からはタッチパッドが無効化できないようだったのでコマンドから実施。&#xA;echo &amp;#39;SUBSYSTEM==&amp;#34;input&amp;#34;, KERNEL==&amp;#34;event[0-9]*&amp;#34;, ENV{ID_INPUT_TOUCHPAD}==&amp;#34;1&amp;#34;, ENV{LIBINPUT_IGNORE_DEVICE}=&amp;#34;1&amp;#34;&amp;#39; | sudo tee /etc/udev/rules.d/99-disable-touchpad.rules sudo udevadm control --reload-rules sudo udevadm trigger 戻したい場合は上記コマンドで生成したファイルを削除する。&#xA;sudo rm /etc/udev/rules.d/99-disable-touchpad.rules Claude Desktopインストール 参考： Claude Desktop が Linux に対応：Ubuntu と Debian 向け公式アプリ（ベータ版） 署名キーをダウンロードする。</description>
-    </item>
-  </channel>
+	<channel>
+		<title>PopOS on Logical Dice 技術ブログ</title>
+		<link>https://www.logical-dice.com/tags/popos/</link>
+		<description>Recent content in PopOS on Logical Dice 技術ブログ</description>
+		<generator>Hugo</generator>
+		<language>ja</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 03 Nov 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.logical-dice.com/tags/popos/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Pop!_OSの初期設定</title>
+				<link>https://www.logical-dice.com/posts/2026/11/03/setup-popos/</link>
+				<pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
+				<guid>https://www.logical-dice.com/posts/2026/11/03/setup-popos/</guid>
+				<description>&lt;h2 id=&#34;環境&#34;&gt;環境&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Pop!_OS 24.04 LTS&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;hr&gt;&#xA;&lt;h2 id=&#34;概要&#34;&gt;概要&lt;/h2&gt;&#xA;&lt;p&gt;UbuntuベースのLinuxデスクトップとして「Pop!_OS」というものが最近流行り始めているようなので使ってみました。&lt;/p&gt;&#xA;&lt;h2 id=&#34;初期設定手順&#34;&gt;初期設定手順&lt;/h2&gt;&#xA;&lt;h3 id=&#34;osインストール&#34;&gt;OSインストール&lt;/h3&gt;&#xA;&lt;p&gt;公式ページからインストーラーをダウンロードして、USBにブートメディアとして書き込む。&lt;br&gt;&#xA;&lt;a href=&#34;https://system76.com/download-pop/?srsltid=AYCX9vLx31ncOSKjXrQwi-M5aOkP8gaxdDigf4ibcRHOS_pAGk8B0Kcj&#34;&gt;ダウンロードページ&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;PC起動時に作成したUSBから起動してインストールする。&lt;/p&gt;&#xA;&lt;h3 id=&#34;日本語入力設定&#34;&gt;日本語入力設定&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;参考： &lt;a href=&#34;https://qiita.com/R61/items/a58065ac4bae7ac3a3d4&#34;&gt;Pop!_OSで日本語入力を快適に行うための環境設定 - Qiita&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;以下のコマンドでmozcを使えるようにする。&lt;/p&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;sudo apt update&#xA;sudo apt install fcitx5 fcitx5-mozc fcitx5-config-qt&#xA;&lt;/code&gt;&lt;/pre&gt;&lt;ul&gt;&#xA;&lt;li&gt;fcitxの設定画面では日本語で絞り込まず、mozcで検索したほうが良い。&lt;/li&gt;&#xA;&lt;li&gt;Fcitxの設定画面でmozcの設定ができる。変換/無変換キーへのIMEオン/オフ割当もそこでできる。&lt;/li&gt;&#xA;&lt;li&gt;PC起動時はなぜか日本語入力できない。タスクバーの入力アイコンから再起動をすると日本語が入力できるようになる。&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h3 id=&#34;デュアルブート時の時刻ずれ解消&#34;&gt;デュアルブート時の時刻ずれ解消&lt;/h3&gt;&#xA;&lt;p&gt;以下コマンドで解消される。&lt;/p&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;sudo timedatectl set-local-rtc 1&#xA;&lt;/code&gt;&lt;/pre&gt;&lt;blockquote&gt;&#xA;&lt;p&gt;なぜか、たまに再度狂ってしまう時がある。再度上記を実行すれば治る。恒久対処法は探し中。&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;h3 id=&#34;タッチパッド無効化&#34;&gt;タッチパッド無効化&lt;/h3&gt;&#xA;&lt;p&gt;Pop!_OSの設定からはタッチパッドが無効化できないようだったのでコマンドから実施。&lt;/p&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;echo &amp;#39;SUBSYSTEM==&amp;#34;input&amp;#34;, KERNEL==&amp;#34;event[0-9]*&amp;#34;, ENV{ID_INPUT_TOUCHPAD}==&amp;#34;1&amp;#34;, ENV{LIBINPUT_IGNORE_DEVICE}=&amp;#34;1&amp;#34;&amp;#39; | sudo tee /etc/udev/rules.d/99-disable-touchpad.rules&#xA;sudo udevadm control --reload-rules&#xA;sudo udevadm trigger&#xA;&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;戻したい場合は上記コマンドで生成したファイルを削除する。&lt;/p&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;sudo rm /etc/udev/rules.d/99-disable-touchpad.rules&#xA;&lt;/code&gt;&lt;/pre&gt;&lt;h3 id=&#34;claude-desktopインストール&#34;&gt;Claude Desktopインストール&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;参考： &lt;a href=&#34;https://pasqualepillitteri.it/ja/news/6975/claude-desktop-linux-beta-ubuntu-debian-ja#google_vignette&#34;&gt;Claude Desktop が Linux に対応：Ubuntu と Debian 向け公式アプリ（ベータ版）&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;署名キーをダウンロードする。&lt;/p&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;sudo curl -fsSLo /usr/share/keyrings/claude-desktop-archive-keyring.asc https://downloads.claude.ai/claude-desktop/key.asc&#xA;&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;aptリポジトリを登録&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>

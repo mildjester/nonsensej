@@ -10,6 +10,12 @@
 	
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Windows10のMySQL Workbenchで2段階のSSH接続を挟みDBへ接続する方法です。">
+	<link rel="canonical" href="https://www.logical-dice.com/posts/2021/03/07/windows-localforward-mysql-workbench/">
+	<link rel="alternate" hreflang="en" href="https://www.logical-dice.com/en/posts/2021/03/07/windows-localforward-mysql-workbench/">
+	<link rel="alternate" hreflang="ja" href="https://www.logical-dice.com/posts/2021/03/07/windows-localforward-mysql-workbench/">
+	<link rel="alternate" hreflang="x-default" href="https://www.logical-dice.com/posts/2021/03/07/windows-localforward-mysql-workbench/">
+
 
 	<title>WindowsのMySQL Workbenchで2段SSH踏み台で接続する|Logical Dice 技術ブログ</title>
 
@@ -41,6 +47,8 @@
       <a href="/" class="nav-title">
         <img class="header-logo" src="/images/logo-banner.jpg" alt="Logical Dice 技術ブログ" />
       </a>
+      <a href="/en/posts/2021/03/07/windows-localforward-mysql-workbench/" class="lang-switch" lang="en" hreflang="en">English</a>
+
     </div>
   </nav>
 </header>
@@ -119,34 +127,34 @@ DBの3306ポートに繋がるようになります。<br>
 <p>MySQL Workbenchの接続設定は以下のようにします。<br>
 SSHコンフィグファイルを読み込む必要はありません。</p>
 <table>
-<thead>
-<tr>
-<th>項目</th>
-<th>内容</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Connection Method</td>
-<td>Standard（TCP/IP)</td>
-</tr>
-<tr>
-<td>Hostname</td>
-<td>127.0.0.1</td>
-</tr>
-<tr>
-<td>Port</td>
-<td>53306</td>
-</tr>
-<tr>
-<td>Username</td>
-<td>DBのユーザー</td>
-</tr>
-<tr>
-<td>Password</td>
-<td>DBのパスワード</td>
-</tr>
-</tbody>
+	<thead>
+			<tr>
+					<th>項目</th>
+					<th>内容</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>Connection Method</td>
+					<td>Standard（TCP/IP)</td>
+			</tr>
+			<tr>
+					<td>Hostname</td>
+					<td>127.0.0.1</td>
+			</tr>
+			<tr>
+					<td>Port</td>
+					<td>53306</td>
+			</tr>
+			<tr>
+					<td>Username</td>
+					<td>DBのユーザー</td>
+			</tr>
+			<tr>
+					<td>Password</td>
+					<td>DBのパスワード</td>
+			</tr>
+	</tbody>
 </table>
 <p>これで設定は完了です。</p>
 <p>繋ぐ場合は以下の手順で繋ぎます。<br>

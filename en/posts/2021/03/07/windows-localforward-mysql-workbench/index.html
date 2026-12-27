@@ -10,6 +10,12 @@
 	
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="How to connect to a database from Windows 10’s MySQL Workbench via a two-step SSH connection.">
+	<link rel="canonical" href="https://www.logical-dice.com/en/posts/2021/03/07/windows-localforward-mysql-workbench/">
+	<link rel="alternate" hreflang="en" href="https://www.logical-dice.com/en/posts/2021/03/07/windows-localforward-mysql-workbench/">
+	<link rel="alternate" hreflang="ja" href="https://www.logical-dice.com/posts/2021/03/07/windows-localforward-mysql-workbench/">
+	<link rel="alternate" hreflang="x-default" href="https://www.logical-dice.com/posts/2021/03/07/windows-localforward-mysql-workbench/">
+
 
 	<title>Connecting via a Two-Step SSH Tunnel with MySQL Workbench on Windows|Logical Dice Techblog</title>
 
@@ -41,6 +47,8 @@
       <a href="/en/" class="nav-title">
         <img class="header-logo" src="/images/logo-banner.jpg" alt="Logical Dice Techblog" />
       </a>
+      <a href="/posts/2021/03/07/windows-localforward-mysql-workbench/" class="lang-switch" lang="ja" hreflang="ja">日本語</a>
+
     </div>
   </nav>
 </header>
@@ -119,34 +127,34 @@ the DB&rsquo;s port 3306.<br>
 <p>Configure the MySQL Workbench connection settings as follows.<br>
 It is not necessary to load the SSH configuration file.</p>
 <table>
-<thead>
-<tr>
-<th>Item</th>
-<th>Content</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Connection Method</td>
-<td>Standard (TCP/IP)</td>
-</tr>
-<tr>
-<td>Hostname</td>
-<td>127.0.0.1</td>
-</tr>
-<tr>
-<td>Port</td>
-<td>53306</td>
-</tr>
-<tr>
-<td>Username</td>
-<td>DB user</td>
-</tr>
-<tr>
-<td>Password</td>
-<td>DB password</td>
-</tr>
-</tbody>
+	<thead>
+			<tr>
+					<th>Item</th>
+					<th>Content</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>Connection Method</td>
+					<td>Standard (TCP/IP)</td>
+			</tr>
+			<tr>
+					<td>Hostname</td>
+					<td>127.0.0.1</td>
+			</tr>
+			<tr>
+					<td>Port</td>
+					<td>53306</td>
+			</tr>
+			<tr>
+					<td>Username</td>
+					<td>DB user</td>
+			</tr>
+			<tr>
+					<td>Password</td>
+					<td>DB password</td>
+			</tr>
+	</tbody>
 </table>
 <p>The configuration is now complete.</p>
 <p>To connect, follow these steps:<br>

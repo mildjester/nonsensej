@@ -10,6 +10,12 @@
 	
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Google Apps Scriptを使ってGmailで受信したメールをSlackに通知する方法です。">
+	<link rel="canonical" href="https://www.logical-dice.com/posts/2020/03/10/gas-gmail-slack/">
+	<link rel="alternate" hreflang="en" href="https://www.logical-dice.com/en/posts/2020/03/10/gas-gmail-slack/">
+	<link rel="alternate" hreflang="ja" href="https://www.logical-dice.com/posts/2020/03/10/gas-gmail-slack/">
+	<link rel="alternate" hreflang="x-default" href="https://www.logical-dice.com/posts/2020/03/10/gas-gmail-slack/">
+
 
 	<title>GASでGmailをSlackに転送する|Logical Dice 技術ブログ</title>
 
@@ -41,6 +47,8 @@
       <a href="/" class="nav-title">
         <img class="header-logo" src="/images/logo-banner.jpg" alt="Logical Dice 技術ブログ" />
       </a>
+      <a href="/en/posts/2020/03/10/gas-gmail-slack/" class="lang-switch" lang="en" hreflang="en">English</a>
+
     </div>
   </nav>
 </header>
@@ -142,34 +150,34 @@ function send(message) {
 <p>トリガー追加画面が開くので、以下のように入力して「保存」をクリックしてください。<br>
 <img src="https://www.logical-dice.com/images/2020/03/gas-gmail-slack-005.png" /></p>
 <table>
-<thead>
-<tr>
-<th>項目</th>
-<th>設定値</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>実行する関数</td>
-<td>main</td>
-</tr>
-<tr>
-<td>実行するデプロイ</td>
-<td>Head</td>
-</tr>
-<tr>
-<td>イベントのソース</td>
-<td>時間主導型</td>
-</tr>
-<tr>
-<td>時間ベースのトリガーのタイプ</td>
-<td>分ベースのタイマー</td>
-</tr>
-<tr>
-<td>時間の間隔</td>
-<td>5分おき</td>
-</tr>
-</tbody>
+	<thead>
+			<tr>
+					<th>項目</th>
+					<th>設定値</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>実行する関数</td>
+					<td>main</td>
+			</tr>
+			<tr>
+					<td>実行するデプロイ</td>
+					<td>Head</td>
+			</tr>
+			<tr>
+					<td>イベントのソース</td>
+					<td>時間主導型</td>
+			</tr>
+			<tr>
+					<td>時間ベースのトリガーのタイプ</td>
+					<td>分ベースのタイマー</td>
+			</tr>
+			<tr>
+					<td>時間の間隔</td>
+					<td>5分おき</td>
+			</tr>
+	</tbody>
 </table>
 <p>連携するGoogleアカウントの選択画面が開くので、Gmailを読み込むアカウントを選択します。<br>
 「このアプリは確認されていません」というアラート画面が開くので、下部の「詳細 ＞ {作成したアプリ名}に移動」をクリックします。<br>
