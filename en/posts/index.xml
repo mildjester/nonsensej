@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Tue, 03 Nov 2026 00:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Sun, 27 Dec 2026 00:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="https://www.logical-dice.com/en/posts/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Why Does Agile Development Create Value?</title>
+				<link>https://www.logical-dice.com/en/posts/2026/12/27/agile-value/</link>
+				<pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://www.logical-dice.com/en/posts/2026/12/27/agile-value/</guid>
+				<description>Agile development may ship fewer changes than waterfall development. Here is why it still tends to deliver more value.</description>
+			</item>
 			<item>
 				<title>Initial Setup of Pop!_OS</title>
 				<link>https://www.logical-dice.com/en/posts/2026/11/03/setup-popos/</link>

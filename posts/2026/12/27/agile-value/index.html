@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ja-JP">
+    <head>
+	
+	<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+				new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+			j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+			'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+	})(window,document,'script','dataLayer','GTM-TDSD7PP');</script>
+	
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="アジャイル開発はウォーターフォール開発より世に出せる修正の数が少なくなることがあります。それでも価値が大きくなりやすい理由を整理しました。">
+	<link rel="canonical" href="https://www.logical-dice.com/posts/2026/12/27/agile-value/">
+	<link rel="alternate" hreflang="en" href="https://www.logical-dice.com/en/posts/2026/12/27/agile-value/">
+	<link rel="alternate" hreflang="ja" href="https://www.logical-dice.com/posts/2026/12/27/agile-value/">
+	<link rel="alternate" hreflang="x-default" href="https://www.logical-dice.com/posts/2026/12/27/agile-value/">
+
+
+	<title>アジャイル開発ではなぜ価値が生めるのか|Logical Dice 技術ブログ</title>
+
+	
+	<link rel="stylesheet" href="/css/style.css">
+	<link rel="stylesheet" href="/css/fonts.css">
+	
+	<link rel="icon" type="image/png" href="/images/favicon.ico">
+	<link rel="apple-touch-icon" sizes="180x180" href="/images/favicon.ico">
+
+	
+	<link href="" rel="alternate" type="application/rss+xml" title="Logical Dice 技術ブログ" />
+</head>
+
+    <body>
+        
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8643910898313899"
+     crossorigin="anonymous"></script>
+
+
+
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TDSD7PP"
+                  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+
+<header>
+  <nav class="nav">
+    <div class="nav-container jc-sb">
+      <a href="/" class="nav-title">
+        <img class="header-logo" src="/images/logo-banner.jpg" alt="Logical Dice 技術ブログ" />
+      </a>
+      <a href="/en/posts/2026/12/27/agile-value/" class="lang-switch" lang="en" hreflang="en">English</a>
+
+    </div>
+  </nav>
+</header>
+
+        <div class="container">
+            
+
+<main>
+	<div class="post">
+		<h1 class="post-title">アジャイル開発ではなぜ価値が生めるのか</h1>
+		<div class="post-info">
+				<p class="publish-date">投稿日: <time datetime="2026-12-27 00:00:00 &#43;0000 UTC" class="catalogue-time">2026年12月27日</time></p>
+			
+				<div class="tags_list">
+					 <div class="tags_item"><a href="https://www.logical-dice.com/tags/agile/">Agile</a></div>
+				</div>
+			
+		</div>
+		<hr />
+		<h2 id="概要">概要</h2>
+<p>「アジャイル開発にすれば、同じ期間でたくさんの機能を作れる」と思われることがあります。<br>
+ただ、作れる数だけで比べると、ウォーターフォール開発の方が多くなることもあります。</p>
+<p>それでもアジャイル開発で価値が生めるのは、<strong>必要だと思ったものを、まだ必要とされているうちに世に出せる</strong>からだと考えています。</p>
+<h2 id="アジャイル開発は数では負けることがある">アジャイル開発は「数」では負けることがある</h2>
+<p>アジャイル開発は、着手してから世に出すまでの時間が短いです。<br>
+一方で、一定期間内に世に出せる修正の総数は、ウォーターフォール開発より少なくなる可能性があります。</p>
+<p>アジャイル開発では、計画、テスト、リリース、振り返りなどを短い間隔で何度も繰り返します。<br>
+ウォーターフォール開発ならまとめて1回で済む作業も毎回発生するので、その分だけ開発に使える時間は減ります。</p>
+<p>例えば、1年間で世に出した修正の累計が以下のようになったとします。<br>
+※説明用の架空の数字です。</p>
+<table>
+	<thead>
+			<tr>
+					<th>経過期間</th>
+					<th>ウォーターフォール</th>
+					<th>アジャイル</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>3ヶ月</td>
+					<td>0件</td>
+					<td>2件</td>
+			</tr>
+			<tr>
+					<td>6ヶ月</td>
+					<td>0件</td>
+					<td>4件</td>
+			</tr>
+			<tr>
+					<td>9ヶ月</td>
+					<td>0件</td>
+					<td>6件</td>
+			</tr>
+			<tr>
+					<td>12ヶ月</td>
+					<td>12件</td>
+					<td>8件</td>
+			</tr>
+	</tbody>
+</table>
+<p>1年後の件数だけを見ると、ウォーターフォール開発の勝ちです。</p>
+<img src="https://www.logical-dice.com/images/2026/agile-value-001.png" alt="世に出した修正の累計のグラフ。12ヶ月後はウォーターフォール12件、アジャイル8件" style="width:600px;"/>  
+<h2 id="世に出る頃には時代遅れになっているかもしれない">世に出る頃には時代遅れになっているかもしれない</h2>
+<p>ウォーターフォール開発では、最初に作るものを決めて、最後にまとめて世に出します。<br>
+先ほどの例だと、世に出るのは1年前に「必要だ」と考えたものです。</p>
+<img src="https://www.logical-dice.com/images/2026/agile-value-002.png" alt="作ると決めてから世に出るまでの期間の比較。ウォーターフォールは12ヶ月、アジャイルは3ヶ月" style="width:600px;"/>  
+<p>1年もあれば、ユーザーの困りごとが変わったり、競合が先に同じような機能を出したりします。<br>
+計画通りに12件作れたとしても、そのうちの何件かは、もう必要とされていないかもしれません。</p>
+<p>アジャイル開発では、必要だと思ったものを比較的早く世に出せます。<br>
+考えた時と世に出た時の間が短いので、時代遅れになりにくいです。<br>
+また、世に出した後の反応を見て、次に作るものを変えることもできます。</p>
+<h2 id="数が少なくても価値は大きくなる">数が少なくても価値は大きくなる</h2>
+<p>修正は、世に出しただけでは価値になりません。<br>
+使う人の役に立って初めて価値になります。</p>
+<p>先ほどの例で、ウォーターフォール開発の12件のうち、今も必要とされているものが5件だったとします。<br>
+アジャイル開発の8件のうち7件が役に立っていれば、件数は少なくても、世に出した価値はアジャイル開発の方が大きいと言えます。<br>
+（1件あたりの価値は同じとします）</p>
+<img src="https://www.logical-dice.com/images/2026/agile-value-003.png" alt="役に立っている修正の数の比較。ウォーターフォールは12件中5件、アジャイルは8件中7件" style="width:600px;"/>  
+<p>さらに、アジャイル開発の最初の2件は3ヶ月目から使われています。<br>
+ウォーターフォール開発の修正が世に出るまでの9ヶ月間も、ずっと価値を届けていることになります。</p>
+<h2 id="あとがき">あとがき</h2>
+<p>もちろん、アジャイル開発にすれば必ず価値が大きくなるわけではありません。<br>
+短い間隔で世に出していても、必要とされていないものを作っていては価値は生まれません。<br>
+逆に、作るものが明確で途中で変わりにくいのであれば、ウォーターフォール開発の方が向いていることもあると思います。</p>
+<p>アジャイル開発をしていると、つい「今回は何件リリースできたか」に目が行きがちです。<br>
+ですが、本当に見るべきなのは「どれだけ価値を届けられたか」だと思います。</p>
+
+	</div>
+</main>
+
+
+            <div id="sidebar">
+	<h4>Author</h4>
+	<div>
+		<p><span class="title">Name: </span>mildjester</p>
+	</div>
+	<div class="icon">
+		<img src="/images/profile.jpg" alt="プロフィール写真" />
+	</div>
+	<div>
+		<p>
+			<span class="title">Jobs: </span>
+			<ul>
+				<li>Web system development</li>
+				<li>Project managiment</li>
+			</ul>
+		</p>
+	</div>
+	<div>
+		<span class="title">SNS:</span>
+		<div class="sns">
+				<a href="https://x.com/mildjester" target="_blank">
+				<img src="/images/x-icon.avif" alt="エックス" />
+			</a>
+			<a href="https://github.com/mildjester" target="_blank">
+				<img src="/images/github-icon.svg" alt="ギットハブ" />
+			</a>
+		</div>
+	</div>
+</div>
+
+        </div>
+        <footer>
+	<div class="footer-container">
+		
+		<span>
+		&copy; 2015 Logical Dice.
+		</span>
+	</div>
+</footer>
+
+    </body>
+</html>

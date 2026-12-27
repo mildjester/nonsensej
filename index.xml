@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Tue, 03 Nov 2026 00:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Sun, 27 Dec 2026 00:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="https://www.logical-dice.com/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>アジャイル開発ではなぜ価値が生めるのか</title>
+				<link>https://www.logical-dice.com/posts/2026/12/27/agile-value/</link>
+				<pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://www.logical-dice.com/posts/2026/12/27/agile-value/</guid>
+				<description>アジャイル開発はウォーターフォール開発より世に出せる修正の数が少なくなることがあります。それでも価値が大きくなりやすい理由を整理しました。</description>
+			</item>
 			<item>
 				<title>Pop!_OSの初期設定</title>
 				<link>https://www.logical-dice.com/posts/2026/11/03/setup-popos/</link>
